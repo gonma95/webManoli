@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /politica-de-privacidad.html
+Disallow: /aviso-legal.html
+Disallow: /gracias.html
+
+Sitemap: https://manuelafernandez-abogada.com/sitemap.xml
