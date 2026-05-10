@@ -18,103 +18,74 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"></noscript>
   <link rel="stylesheet" href="/css/styles.css">
   <style>
-    /* --- Contact options (cards at top) --- */
-    .contact-options {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.25rem;
-      max-width: 760px;
-      margin: 0 auto 4rem;
-    }
-    .contact-option {
-      background: #fff;
-      border: 1px solid var(--clr-sand);
-      border-radius: var(--radius-lg);
-      padding: 2rem;
-      text-align: center;
-      transition: var(--transition);
-    }
-    .contact-option:hover {
-      transform: translateY(-3px);
-      box-shadow: var(--shadow);
-      border-color: var(--clr-accent);
-    }
-    .contact-option__icon {
-      width: 56px;
-      height: 56px;
-      border-radius: 50%;
-      background: var(--clr-cream);
-      border: 1px solid var(--clr-sand);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 1.25rem;
-      transition: var(--transition);
-    }
-    .contact-option__icon svg { width: 22px; height: 22px; stroke: var(--clr-accent); fill: none; stroke-width: 1.6; }
-    .contact-option:hover .contact-option__icon { background: var(--clr-primary); border-color: var(--clr-primary); }
-    .contact-option:hover .contact-option__icon svg { stroke: var(--clr-accent-light); }
-    .contact-option__icon--wa svg { fill: var(--clr-accent); stroke: none; }
-    .contact-option:hover .contact-option__icon--wa svg { fill: var(--clr-accent-light); }
-    .contact-option h4 { font-family: var(--ff-serif); font-size: 1.25rem; font-weight: 600; color: var(--clr-dark); margin-bottom: .4rem; }
-    .contact-option p { font-size: .87rem; color: var(--clr-mid); line-height: 1.7; margin-bottom: 1.25rem; }
+    /* --- Contact options (transparent on dark olive) --- */
+    .contact-options { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; max-width: 760px; margin: 0 auto 4rem; }
+    .contact-option { background: transparent; border: 1px solid var(--clr-card-border); border-radius: var(--radius-lg); padding: 2rem; text-align: center; transition: var(--transition); }
+    .contact-option:hover { transform: translateY(-3px); border-color: var(--clr-gold-light); background: rgba(212,175,55,.05); }
+    .contact-option__icon { width: 56px; height: 56px; border-radius: 50%; background: rgba(255,255,255,.04); border: 1px solid var(--clr-card-border); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.25rem; transition: var(--transition); }
+    .contact-option__icon svg { width: 22px; height: 22px; stroke: var(--clr-gold-light); fill: none; stroke-width: 1.6; }
+    .contact-option:hover .contact-option__icon { background: var(--clr-gold-light); border-color: var(--clr-gold-light); }
+    .contact-option:hover .contact-option__icon svg { stroke: #fff; }
+    .contact-option__icon--wa svg { fill: var(--clr-gold-light); stroke: none; }
+    .contact-option:hover .contact-option__icon--wa svg { fill: #fff; }
+    .contact-option h4 { font-family: var(--ff-serif); font-size: 1.25rem; font-weight: 600; color: #fff; margin-bottom: .4rem; }
+    .contact-option p { font-size: .87rem; color: rgba(255,255,255,.65); line-height: 1.7; margin-bottom: 1.25rem; }
     .contact-option .btn { width: 100%; justify-content: center; }
 
     /* --- Contact info + form layout --- */
     .contact-layout { display: grid; grid-template-columns: 1.05fr .95fr; gap: 4rem; align-items: start; }
-
     .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
     .contact-detail { display: flex; gap: 1rem; align-items: flex-start; }
-    .contact-detail__icon { width: 42px; height: 42px; background: var(--clr-cream); border: 1px solid var(--clr-sand); border-radius: var(--radius); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-    .contact-detail__icon svg { width: 17px; height: 17px; stroke: var(--clr-accent); stroke-width: 1.5; fill: none; }
-    .contact-detail__label { display: block; font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--clr-light); margin-bottom: .35rem; }
-    .contact-detail__value { font-size: .9rem; color: var(--clr-dark); line-height: 1.65; }
-    .contact-detail__value a { color: var(--clr-dark); transition: color .2s; }
-    .contact-detail__value a:hover { color: var(--clr-accent); }
+    .contact-detail__icon { width: 42px; height: 42px; background: rgba(255,255,255,.04); border: 1px solid var(--clr-card-border); border-radius: var(--radius); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .contact-detail__icon svg { width: 17px; height: 17px; stroke: var(--clr-gold-light); stroke-width: 1.5; fill: none; }
+    .contact-detail__label { display: block; font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: rgba(255,255,255,.45); margin-bottom: .35rem; }
+    .contact-detail__value { font-size: .9rem; color: #fff; line-height: 1.65; }
+    .contact-detail__value a { color: #fff; transition: color .2s; }
+    .contact-detail__value a:hover { color: var(--clr-gold-light); }
 
     .schedule-grid { display: flex; flex-direction: column; gap: .5rem; margin-top: .25rem; }
     .schedule-row { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; }
-    .schedule-day { font-size: .78rem; font-weight: 600; color: var(--clr-dark); min-width: 6.2rem; }
-    .schedule-chip { font-size: .74rem; background: var(--clr-cream); border: 1px solid var(--clr-sand); color: var(--clr-mid); border-radius: 999px; padding: .2rem .7rem; white-space: nowrap; }
+    .schedule-day { font-size: .78rem; font-weight: 600; color: #fff; min-width: 6.2rem; }
+    .schedule-chip { font-size: .74rem; background: rgba(255,255,255,.04); border: 1px solid var(--clr-card-border); color: rgba(255,255,255,.7); border-radius: 999px; padding: .2rem .7rem; white-space: nowrap; }
 
-    .first-visit-card { background: var(--clr-cream); border: 1px solid var(--clr-sand); border-radius: var(--radius-lg); padding: 1.5rem 1.6rem; margin-top: .5rem; }
-    .first-visit-card h5 { font-family: var(--ff-sans); font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; color: var(--clr-accent); margin-bottom: .85rem; }
+    .first-visit-card { background: transparent; border: 1px solid var(--clr-card-border); border-radius: var(--radius-lg); padding: 1.5rem 1.6rem; margin-top: .5rem; }
+    .first-visit-card h5 { font-family: var(--ff-sans); font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; color: var(--clr-gold-light); margin-bottom: .85rem; }
     .first-visit-card ul { display: flex; flex-direction: column; gap: .55rem; }
-    .first-visit-card li { display: flex; gap: .65rem; align-items: flex-start; font-size: .865rem; color: var(--clr-mid); line-height: 1.6; }
-    .first-visit-card li::before { content: '✓'; color: var(--clr-accent); font-weight: 700; flex-shrink: 0; }
+    .first-visit-card li { display: flex; gap: .65rem; align-items: flex-start; font-size: .865rem; color: rgba(255,255,255,.7); line-height: 1.6; }
+    .first-visit-card li::before { content: '✓'; color: var(--clr-gold-light); font-weight: 700; flex-shrink: 0; }
 
-    .form-card { background: #fff; border: 1px solid var(--clr-sand); border-radius: var(--radius-lg); padding: 2rem; }
+    .form-card { background: transparent; border: 1px solid var(--clr-card-border); border-radius: var(--radius-lg); padding: 2rem; }
     .form-card .section-label { margin-bottom: .65rem; }
-    .form-card h3 { font-family: var(--ff-serif); font-size: 1.6rem; font-weight: 600; color: var(--clr-dark); margin-bottom: .5rem; line-height: 1.25; }
-    .form-card > p { font-size: .9rem; color: var(--clr-mid); margin-bottom: 1.5rem; line-height: 1.7; }
+    .form-card h3 { font-family: var(--ff-serif); font-size: 1.6rem; font-weight: 600; color: #fff; margin-bottom: .5rem; line-height: 1.25; }
+    .form-card > p { font-size: .9rem; color: rgba(255,255,255,.65); margin-bottom: 1.5rem; line-height: 1.7; }
 
     /* --- Map & directions --- */
-    .map-wrap { width: 100%; aspect-ratio: 16/7; min-height: 380px; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--clr-sand); }
+    .map-wrap { width: 100%; aspect-ratio: 16/7; min-height: 380px; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--clr-card-border); filter: brightness(.9) saturate(.85); }
     .map-wrap iframe { width: 100%; height: 100%; border: 0; display: block; }
 
     .directions-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2rem; }
-    .direction-card { background: var(--clr-cream); border: 1px solid var(--clr-sand); border-radius: var(--radius-lg); padding: 1.4rem 1.4rem 1.5rem; display: flex; gap: .85rem; align-items: flex-start; }
+    .direction-card { background: transparent; border: 1px solid var(--clr-card-border); border-radius: var(--radius-lg); padding: 1.4rem 1.4rem 1.5rem; display: flex; gap: .85rem; align-items: flex-start; }
     .direction-card__icon { flex-shrink: 0; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; }
-    .direction-card__icon svg { width: 22px; height: 22px; stroke: var(--clr-accent); stroke-width: 1.5; fill: none; }
-    .direction-card h5 { font-family: var(--ff-serif); font-size: 1.1rem; font-weight: 600; color: var(--clr-dark); margin-bottom: .3rem; }
-    .direction-card p { font-size: .835rem; color: var(--clr-mid); line-height: 1.65; }
-    .direction-card em { font-style: italic; color: var(--clr-light); font-size: .78rem; }
-    .bus-origin { font-weight: 600; color: var(--clr-dark); }
+    .direction-card__icon svg { width: 22px; height: 22px; stroke: var(--clr-gold-light); stroke-width: 1.5; fill: none; }
+    .direction-card h5 { font-family: var(--ff-serif); font-size: 1.1rem; font-weight: 600; color: #fff; margin-bottom: .3rem; }
+    .direction-card p { font-size: .835rem; color: rgba(255,255,255,.65); line-height: 1.65; }
+    .direction-card em { font-style: italic; color: rgba(255,255,255,.4); font-size: .78rem; }
+    .bus-origin { font-weight: 600; color: #fff; }
     .direction-card__detail { margin-top: .35rem; }
     .direction-card__detail p { margin-top: .35rem; }
-    .bus-expand-btn { display: inline-flex; align-items: center; gap: .35rem; margin-top: .65rem; padding: .25rem .7rem; background: transparent; border: 1px solid var(--clr-accent); border-radius: 999px; color: var(--clr-accent); font-family: var(--ff-sans); font-size: .73rem; cursor: pointer; transition: background .2s, color .2s; }
-    .bus-expand-btn:hover { background: var(--clr-accent); color: #fff; }
+    .bus-expand-btn { display: inline-flex; align-items: center; gap: .35rem; margin-top: .65rem; padding: .25rem .7rem; background: transparent; border: 1px solid var(--clr-gold-light); border-radius: 999px; color: var(--clr-gold-light); font-family: var(--ff-sans); font-size: .73rem; cursor: pointer; transition: background .2s, color .2s; }
+    .bus-expand-btn:hover { background: var(--clr-gold-light); color: #fff; }
 
     /* --- FAQ --- */
     .faq { display: flex; flex-direction: column; gap: .85rem; margin-top: 2rem; max-width: 740px; margin-left: auto; margin-right: auto; }
-    .faq-card { background: #fff; border: 1px solid var(--clr-sand); border-radius: var(--radius-lg); overflow: hidden; }
-    .faq-card__q { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.5rem; background: none; border: none; cursor: pointer; font-family: var(--ff-sans); font-size: .92rem; font-weight: 500; color: var(--clr-dark); text-align: left; transition: background .2s; }
-    .faq-card__q:hover { background: var(--clr-cream); }
-    .faq-card__q::after { content: '+'; color: var(--clr-accent); font-size: 1.3rem; font-weight: 300; line-height: 1; transition: transform .35s cubic-bezier(.4,0,.2,1); }
+    .faq-card { background: transparent; border: 1px solid var(--clr-card-border); border-radius: var(--radius-lg); overflow: hidden; }
+    .faq-card__q { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.5rem; background: none; border: none; cursor: pointer; font-family: var(--ff-sans); font-size: .92rem; font-weight: 500; color: #fff; text-align: left; transition: background .2s; }
+    .faq-card__q:hover { background: rgba(255,255,255,.03); }
+    .faq-card__q::after { content: '+'; color: var(--clr-gold-light); font-size: 1.3rem; font-weight: 300; line-height: 1; transition: transform .35s cubic-bezier(.4,0,.2,1); }
     .faq-card.open .faq-card__q::after { transform: rotate(45deg); }
-    .faq-card__a { max-height: 0; overflow: hidden; transition: max-height .45s cubic-bezier(.4,0,.2,1); background: var(--clr-cream); }
+    .faq-card__a { max-height: 0; overflow: hidden; transition: max-height .45s cubic-bezier(.4,0,.2,1); background: rgba(255,255,255,.025); }
     .faq-card.open .faq-card__a { max-height: 400px; }
-    .faq-card__a p { padding: 0 1.5rem 1.25rem; font-size: .87rem; color: var(--clr-mid); line-height: 1.8; }
+    .faq-card__a p { padding: .25rem 1.5rem 1.25rem; font-size: .87rem; color: rgba(255,255,255,.7); line-height: 1.8; }
 
     @media (max-width: 1024px) {
       .contact-layout { grid-template-columns: 1fr; }
@@ -153,7 +124,7 @@
           <div class="dropdown-footer"><a href="/servicios/">Ver todos los servicios →</a></div>
         </div>
       </li>
-      <li><a href="/contacto/" class="navbar__link" aria-current="page">Contacto</a></li>
+      <li><a href="/blog/" class="navbar__link">Blog</a></li><li><a href="/contacto/" class="navbar__link" aria-current="page">Contacto</a></li>
       <li><a href="/contacto/" class="navbar__link navbar__cta">Pedir cita</a></li>
     </ul>
     <button class="navbar__hamburger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -168,6 +139,7 @@
   <a href="/derecho-familia/" class="navbar__link" style="padding-left:2rem;font-size:.85rem;color:var(--clr-light);">→ Derecho de Familia</a>
   <a href="/derecho-administrativo/" class="navbar__link" style="padding-left:2rem;font-size:.85rem;color:var(--clr-light);">→ Derecho Administrativo</a>
   <a href="/violencia-de-genero/" class="navbar__link" style="padding-left:2rem;font-size:.85rem;color:var(--clr-light);">→ Violencia de Género</a>
+  <a href="/blog/" class="navbar__link">Blog</a>
   <a href="/contacto/" class="navbar__link">Contacto</a>
   <a href="/contacto/" class="navbar__link navbar__cta">Pedir cita</a>
 </div>
@@ -183,7 +155,7 @@
       </nav>
       <div class="page-hero__inner" style="margin-top:1.5rem;">
         <span class="page-hero__badge">Primera consulta · 70 €</span>
-        <h1 class="page-hero__title">Aquí empieza tu <em style="font-style:italic;color:var(--clr-accent-light);font-weight:400;">defensa</em></h1>
+        <h1 class="page-hero__title">Aquí empieza tu <em style="font-style:italic;color:var(--clr-gold-light);font-weight:400;">defensa</em></h1>
         <p class="page-hero__text">Cuéntame tu situación: rellena el formulario, llámame o escríbeme por WhatsApp. Respondo en menos de 24 horas en días laborables.</p>
       </div>
     </div>
@@ -488,6 +460,7 @@
     <div class="footer__col"><h3>Información</h3><ul>
       <li><a href="/sobre-mi/">Sobre mí</a></li>
       <li><a href="/servicios/">Áreas de práctica</a></li>
+      <li><a href="/blog/">Blog</a></li>
       <li><a href="/abogada-majadahonda/">Abogada en Majadahonda</a></li>
       <li><a href="/contacto/">Contacto</a></li>
     </ul></div>
@@ -497,7 +470,7 @@
       <li><span>C/ Granadilla, 22, local 4-1<br>28220 Majadahonda, Madrid</span></li>
     </ul></div>
   </div>
-  <div class="container" style="padding-top:1.5rem;padding-bottom:1rem;border-top:1px solid rgba(255,255,255,.07);text-align:center;">
+  <div class="container" style="padding-top:1.5rem;padding-bottom:1rem;border-top:1px solid rgba(212,175,55,.14);text-align:center;">
     <p style="font-size:.73rem;color:rgba(255,255,255,.3);margin:0;">Majadahonda · Las Rozas · Pozuelo de Alarcón · Boadilla del Monte · Villanueva del Pardillo · Madrid</p>
   </div>
   <div class="container footer__bottom">
