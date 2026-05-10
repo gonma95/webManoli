@@ -3,20 +3,128 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contacto | Manuela Fernández Abogada · Majadahonda</title>
-  <meta name="description" content="Contacta con Manuela Fernández, abogada en Majadahonda. Primera consulta gratuita y sin compromiso. Atención presencial y online.">
+  <title>Contacto y Cita | Manuela Fernández Abogada · Majadahonda</title>
+  <meta name="description" content="Contacta con Manuela Fernández, abogada en Majadahonda. Primera consulta orientativa de una hora por 70 €. Atención presencial en C/ Granadilla 22 y online por videoconferencia.">
   <link rel="canonical" href="https://manuelafernandez-abogada.com/contacto/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://manuelafernandez-abogada.com/contacto/">
-  <meta property="og:title" content="Contacto | Manuela Fernández Abogada">
-  <meta property="og:description" content="Primera consulta gratuita y sin compromiso. Cuéntame tu caso.">
+  <meta property="og:title" content="Pide cita | Manuela Fernández Abogada">
+  <meta property="og:description" content="Primera consulta orientativa por 70 €. Presencial en Majadahonda u online por videoconferencia.">
   <meta property="og:image" content="https://manuelafernandez-abogada.com/img/og-image.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=optional" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=optional"></noscript>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"></noscript>
   <link rel="stylesheet" href="/css/styles.css">
+  <style>
+    /* --- Contact options (cards at top) --- */
+    .contact-options {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      max-width: 760px;
+      margin: 0 auto 4rem;
+    }
+    .contact-option {
+      background: #fff;
+      border: 1px solid var(--clr-sand);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      text-align: center;
+      transition: var(--transition);
+    }
+    .contact-option:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+      border-color: var(--clr-accent);
+    }
+    .contact-option__icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--clr-cream);
+      border: 1px solid var(--clr-sand);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.25rem;
+      transition: var(--transition);
+    }
+    .contact-option__icon svg { width: 22px; height: 22px; stroke: var(--clr-accent); fill: none; stroke-width: 1.6; }
+    .contact-option:hover .contact-option__icon { background: var(--clr-primary); border-color: var(--clr-primary); }
+    .contact-option:hover .contact-option__icon svg { stroke: var(--clr-accent-light); }
+    .contact-option__icon--wa svg { fill: var(--clr-accent); stroke: none; }
+    .contact-option:hover .contact-option__icon--wa svg { fill: var(--clr-accent-light); }
+    .contact-option h4 { font-family: var(--ff-serif); font-size: 1.25rem; font-weight: 600; color: var(--clr-dark); margin-bottom: .4rem; }
+    .contact-option p { font-size: .87rem; color: var(--clr-mid); line-height: 1.7; margin-bottom: 1.25rem; }
+    .contact-option .btn { width: 100%; justify-content: center; }
+
+    /* --- Contact info + form layout --- */
+    .contact-layout { display: grid; grid-template-columns: 1.05fr .95fr; gap: 4rem; align-items: start; }
+
+    .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+    .contact-detail { display: flex; gap: 1rem; align-items: flex-start; }
+    .contact-detail__icon { width: 42px; height: 42px; background: var(--clr-cream); border: 1px solid var(--clr-sand); border-radius: var(--radius); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .contact-detail__icon svg { width: 17px; height: 17px; stroke: var(--clr-accent); stroke-width: 1.5; fill: none; }
+    .contact-detail__label { display: block; font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--clr-light); margin-bottom: .35rem; }
+    .contact-detail__value { font-size: .9rem; color: var(--clr-dark); line-height: 1.65; }
+    .contact-detail__value a { color: var(--clr-dark); transition: color .2s; }
+    .contact-detail__value a:hover { color: var(--clr-accent); }
+
+    .schedule-grid { display: flex; flex-direction: column; gap: .5rem; margin-top: .25rem; }
+    .schedule-row { display: flex; align-items: center; gap: .55rem; flex-wrap: wrap; }
+    .schedule-day { font-size: .78rem; font-weight: 600; color: var(--clr-dark); min-width: 6.2rem; }
+    .schedule-chip { font-size: .74rem; background: var(--clr-cream); border: 1px solid var(--clr-sand); color: var(--clr-mid); border-radius: 999px; padding: .2rem .7rem; white-space: nowrap; }
+
+    .first-visit-card { background: var(--clr-cream); border: 1px solid var(--clr-sand); border-radius: var(--radius-lg); padding: 1.5rem 1.6rem; margin-top: .5rem; }
+    .first-visit-card h5 { font-family: var(--ff-sans); font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; color: var(--clr-accent); margin-bottom: .85rem; }
+    .first-visit-card ul { display: flex; flex-direction: column; gap: .55rem; }
+    .first-visit-card li { display: flex; gap: .65rem; align-items: flex-start; font-size: .865rem; color: var(--clr-mid); line-height: 1.6; }
+    .first-visit-card li::before { content: '✓'; color: var(--clr-accent); font-weight: 700; flex-shrink: 0; }
+
+    .form-card { background: #fff; border: 1px solid var(--clr-sand); border-radius: var(--radius-lg); padding: 2rem; }
+    .form-card .section-label { margin-bottom: .65rem; }
+    .form-card h3 { font-family: var(--ff-serif); font-size: 1.6rem; font-weight: 600; color: var(--clr-dark); margin-bottom: .5rem; line-height: 1.25; }
+    .form-card > p { font-size: .9rem; color: var(--clr-mid); margin-bottom: 1.5rem; line-height: 1.7; }
+
+    /* --- Map & directions --- */
+    .map-wrap { width: 100%; aspect-ratio: 16/7; min-height: 380px; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--clr-sand); }
+    .map-wrap iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+    .directions-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 2rem; }
+    .direction-card { background: var(--clr-cream); border: 1px solid var(--clr-sand); border-radius: var(--radius-lg); padding: 1.4rem 1.4rem 1.5rem; display: flex; gap: .85rem; align-items: flex-start; }
+    .direction-card__icon { flex-shrink: 0; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; }
+    .direction-card__icon svg { width: 22px; height: 22px; stroke: var(--clr-accent); stroke-width: 1.5; fill: none; }
+    .direction-card h5 { font-family: var(--ff-serif); font-size: 1.1rem; font-weight: 600; color: var(--clr-dark); margin-bottom: .3rem; }
+    .direction-card p { font-size: .835rem; color: var(--clr-mid); line-height: 1.65; }
+    .direction-card em { font-style: italic; color: var(--clr-light); font-size: .78rem; }
+    .bus-origin { font-weight: 600; color: var(--clr-dark); }
+    .direction-card__detail { margin-top: .35rem; }
+    .direction-card__detail p { margin-top: .35rem; }
+    .bus-expand-btn { display: inline-flex; align-items: center; gap: .35rem; margin-top: .65rem; padding: .25rem .7rem; background: transparent; border: 1px solid var(--clr-accent); border-radius: 999px; color: var(--clr-accent); font-family: var(--ff-sans); font-size: .73rem; cursor: pointer; transition: background .2s, color .2s; }
+    .bus-expand-btn:hover { background: var(--clr-accent); color: #fff; }
+
+    /* --- FAQ --- */
+    .faq { display: flex; flex-direction: column; gap: .85rem; margin-top: 2rem; max-width: 740px; margin-left: auto; margin-right: auto; }
+    .faq-card { background: #fff; border: 1px solid var(--clr-sand); border-radius: var(--radius-lg); overflow: hidden; }
+    .faq-card__q { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.5rem; background: none; border: none; cursor: pointer; font-family: var(--ff-sans); font-size: .92rem; font-weight: 500; color: var(--clr-dark); text-align: left; transition: background .2s; }
+    .faq-card__q:hover { background: var(--clr-cream); }
+    .faq-card__q::after { content: '+'; color: var(--clr-accent); font-size: 1.3rem; font-weight: 300; line-height: 1; transition: transform .35s cubic-bezier(.4,0,.2,1); }
+    .faq-card.open .faq-card__q::after { transform: rotate(45deg); }
+    .faq-card__a { max-height: 0; overflow: hidden; transition: max-height .45s cubic-bezier(.4,0,.2,1); background: var(--clr-cream); }
+    .faq-card.open .faq-card__a { max-height: 400px; }
+    .faq-card__a p { padding: 0 1.5rem 1.25rem; font-size: .87rem; color: var(--clr-mid); line-height: 1.8; }
+
+    @media (max-width: 1024px) {
+      .contact-layout { grid-template-columns: 1fr; }
+      .form-card { order: -1; }
+    }
+    @media (max-width: 768px) {
+      .contact-options { grid-template-columns: 1fr; }
+      .directions-grid { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body>
 
@@ -46,7 +154,7 @@
         </div>
       </li>
       <li><a href="/contacto/" class="navbar__link" aria-current="page">Contacto</a></li>
-      <li><a href="/contacto/" class="navbar__link navbar__cta">Consulta gratuita</a></li>
+      <li><a href="/contacto/" class="navbar__link navbar__cta">Pedir cita</a></li>
     </ul>
     <button class="navbar__hamburger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -61,11 +169,12 @@
   <a href="/derecho-administrativo/" class="navbar__link" style="padding-left:2rem;font-size:.85rem;color:var(--clr-light);">→ Derecho Administrativo</a>
   <a href="/violencia-de-genero/" class="navbar__link" style="padding-left:2rem;font-size:.85rem;color:var(--clr-light);">→ Violencia de Género</a>
   <a href="/contacto/" class="navbar__link">Contacto</a>
-  <a href="/contacto/" class="navbar__link navbar__cta">Consulta gratuita</a>
+  <a href="/contacto/" class="navbar__link navbar__cta">Pedir cita</a>
 </div>
 
 <main id="main">
 
+  <!-- PAGE HERO -->
   <section class="page-hero">
     <div class="container">
       <nav class="breadcrumb">
@@ -73,132 +182,287 @@
         <span style="color:rgba(255,255,255,.7);">Contacto</span>
       </nav>
       <div class="page-hero__inner" style="margin-top:1.5rem;">
-        <span class="page-hero__badge">Primera consulta gratuita</span>
-        <h1 class="page-hero__title">Cuéntame tu caso</h1>
-        <p class="page-hero__text">Rellena el formulario y me pondré en contacto contigo en menos de 24 horas. También puedes llamarme directamente o escribirme por WhatsApp.</p>
+        <span class="page-hero__badge">Primera consulta · 70 €</span>
+        <h1 class="page-hero__title">Aquí empieza tu <em style="font-style:italic;color:var(--clr-accent-light);font-weight:400;">defensa</em></h1>
+        <p class="page-hero__text">Cuéntame tu situación: rellena el formulario, llámame o escríbeme por WhatsApp. Respondo en menos de 24 horas en días laborables.</p>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <!-- CONTACT OPTIONS -->
+  <section class="section section--alt">
     <div class="container">
-      <div id="form-success" style="display:none;background:#f0fdf4;border:1px solid #86efac;border-radius:var(--radius-lg);padding:1.5rem 2rem;margin-bottom:2rem;color:#166534;font-weight:500;">
-        ✓ Mensaje recibido. Me pondré en contacto contigo en menos de 24 horas.
+      <div class="contact-options">
+
+        <div class="contact-option reveal">
+          <div class="contact-option__icon contact-option__icon--wa">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          </div>
+          <h4>WhatsApp</h4>
+          <p>La forma más rápida de contactar. Escríbeme un mensaje breve con tu situación y te respondo lo antes posible.</p>
+          <a href="https://wa.me/34620402240?text=Hola%2C%20he%20visto%20tu%20web%20y%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20para%20una%20primera%20consulta.%20Gracias" target="_blank" rel="noopener" class="btn btn-primary">Abrir WhatsApp</a>
+        </div>
+
+        <div class="contact-option reveal reveal-delay-1">
+          <div class="contact-option__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 3.07 9.8a19.79 19.79 0 0 1-3.07-8.68A2 2 0 0 1 2 .84h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L6.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h4>Llámame</h4>
+          <p>Disponible en horario de despacho. Si no puedo atender en el momento, te devuelvo la llamada en cuanto pueda.</p>
+          <a href="tel:+34620402240" class="btn btn-primary">620 40 22 40</a>
+        </div>
+
       </div>
-      <div class="contact-grid">
 
-        <!-- FORMULARIO NETLIFY -->
-        <form name="contacto" method="POST" data-netlify="true" action="/contacto/?enviado=1" netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="contacto">
-          <p style="display:none;"><label>No rellenes esto: <input name="bot-field"></label></p>
+      <!-- INFO + FORM -->
+      <div class="contact-layout">
 
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+        <!-- Left: info -->
+        <div class="contact-info reveal">
+          <div>
+            <span class="section-label">Primera consulta · 70 €</span>
+            <h2 class="section-title" style="margin-bottom:.6rem;">Pide tu cita</h2>
+            <p style="font-size:.93rem;color:var(--clr-mid);line-height:1.85;">Elige la opción que te resulte más cómoda. Toda la información es estrictamente confidencial.</p>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="contact-detail__label">Despacho presencial</span>
+              <span class="contact-detail__value">C/ Granadilla, 22, local 4-1<br>28220 Majadahonda, Madrid</span>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <span class="contact-detail__label">Horario de atención</span>
+              <div class="schedule-grid">
+                <div class="schedule-row">
+                  <span class="schedule-day">Lunes a jueves</span>
+                  <span class="schedule-chip">10:00 – 14:00</span>
+                  <span class="schedule-chip">16:00 – 20:00</span>
+                </div>
+                <div class="schedule-row">
+                  <span class="schedule-day">Viernes</span>
+                  <span class="schedule-chip">10:00 – 17:00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="22" x2="16" y2="22"/><line x1="12" y1="18" x2="12" y2="22"/></svg>
+            </div>
+            <div>
+              <span class="contact-detail__label">Consultas online</span>
+              <span class="contact-detail__value">Por videoconferencia<br>Disponible todo el año</span>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <span class="contact-detail__label">Email</span>
+              <span class="contact-detail__value"><a href="mailto:manuela.fer.g@icam.es">manuela.fer.g@icam.es</a></span>
+            </div>
+          </div>
+
+          <div class="first-visit-card">
+            <h5>La primera consulta (70 €) incluye</h5>
+            <ul>
+              <li>Una hora aproximadamente, presencial u online</li>
+              <li>Análisis jurídico de tu caso y de la documentación</li>
+              <li>Explicación clara de tus opciones legales y plazos</li>
+              <li>Presupuesto cerrado o baremo de honorarios antes de empezar</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right: form -->
+        <div class="form-card reveal reveal-delay-1" id="cita">
+          <span class="section-label">Formulario de contacto</span>
+          <h3>Cuéntame tu caso</h3>
+          <p>Te respondo en menos de 24 horas en días laborables para concretar día y hora.</p>
+
+          <form name="contacto" method="POST" data-netlify="true" action="/contacto/?enviado=1" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="contacto">
+            <p style="display:none;"><label>No rellenes esto: <input name="bot-field"></label></p>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+              <div class="form-group">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+              </div>
+              <div class="form-group">
+                <label for="apellidos">Apellidos</label>
+                <input type="text" id="apellidos" name="apellidos" placeholder="Tus apellidos">
+              </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required placeholder="tu@email.com">
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="6XX XXX XXX">
+              </div>
+            </div>
+
             <div class="form-group">
-              <label for="nombre">Nombre *</label>
-              <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+              <label for="area">Área jurídica *</label>
+              <select id="area" name="area" required>
+                <option value="">— Selecciona un área —</option>
+                <option>Derecho Penal</option>
+                <option>Derecho Civil</option>
+                <option>Derecho de Familia</option>
+                <option>Derecho Administrativo</option>
+                <option>Violencia de Género</option>
+                <option>Otra / No estoy segura</option>
+              </select>
             </div>
+
             <div class="form-group">
-              <label for="apellidos">Apellidos *</label>
-              <input type="text" id="apellidos" name="apellidos" required placeholder="Tus apellidos">
+              <label for="modalidad">Modalidad preferida *</label>
+              <select id="modalidad" name="modalidad" required>
+                <option value="">— Selecciona —</option>
+                <option>Presencial (Majadahonda)</option>
+                <option>Online (videoconferencia)</option>
+                <option>Cualquiera de las dos</option>
+              </select>
             </div>
-          </div>
 
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
             <div class="form-group">
-              <label for="email">Email *</label>
-              <input type="email" id="email" name="email" required placeholder="tu@email.com">
+              <label for="mensaje">Cuéntame brevemente tu situación</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Describe lo que necesites contar. Toda la información es confidencial — comparte solo lo que te sientas cómodo."></textarea>
             </div>
-            <div class="form-group">
-              <label for="telefono">Teléfono</label>
-              <input type="tel" id="telefono" name="telefono" placeholder="6XX XXX XXX">
+
+            <div class="form-consent">
+              <input type="checkbox" id="privacidad" name="privacidad" required>
+              <label for="privacidad">He leído y acepto la <a href="/politica-de-privacidad/">política de privacidad</a>. Mis datos se utilizarán únicamente para gestionar mi solicitud de consulta.</label>
             </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:1rem;font-size:.95rem;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Enviar solicitud
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP & LOCATION -->
+  <section class="section" id="ubicacion">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">Cómo llegar</span>
+        <h2 class="section-title">Despacho en Majadahonda</h2>
+        <p class="section-subtitle">C/ Granadilla, 22, local 4-1 · 28220 Majadahonda, Madrid</p>
+      </div>
+
+      <div class="map-wrap reveal">
+        <iframe
+          src="https://maps.google.com/maps?q=Calle+Granadilla+22,+Majadahonda,+Madrid&output=embed&hl=es&z=17"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Mapa del despacho de Manuela Fernández, Majadahonda"></iframe>
+      </div>
+
+      <div class="directions-grid reveal">
+
+        <div class="direction-card">
+          <span class="direction-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="16" rx="2"/><path d="M4 11h16"/><path d="M8 19l-2 3"/><path d="M16 19l2 3"/><circle cx="8" cy="15" r="1"/><circle cx="16" cy="15" r="1"/></svg>
+          </span>
+          <div>
+            <h5>Cercanías</h5>
+            <p>C7 o C10 hasta <strong>Estación de Majadahonda</strong> + autobús 651 o 650A hasta C. Granadilla.</p>
           </div>
+        </div>
 
-          <div class="form-group">
-            <label for="area">Área jurídica</label>
-            <select id="area" name="area">
-              <option value="">Selecciona un área (opcional)</option>
-              <option>Derecho Penal</option>
-              <option>Derecho Civil</option>
-              <option>Derecho de Familia</option>
-              <option>Derecho Administrativo</option>
-              <option>Violencia de Género</option>
-              <option>Otro / No sé</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="mensaje">Cuéntame tu situación *</label>
-            <textarea id="mensaje" name="mensaje" required placeholder="Describe brevemente tu caso. Toda la información es confidencial."></textarea>
-          </div>
-
-          <div class="form-group">
-            <label for="como">¿Cómo prefieres que contactemos?</label>
-            <select id="como" name="preferencia_contacto">
-              <option>Por email</option>
-              <option>Por teléfono</option>
-              <option>Por WhatsApp</option>
-              <option>Cualquier vía</option>
-            </select>
-          </div>
-
-          <div class="form-consent">
-            <input type="checkbox" id="privacidad" name="privacidad" required>
-            <label for="privacidad">He leído y acepto la <a href="/politica-de-privacidad/">política de privacidad</a>. La información que facilito será tratada de forma confidencial y únicamente para atender mi consulta.</label>
-          </div>
-
-          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:1rem;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-            Enviar consulta
-          </button>
-          <p style="font-size:.78rem;color:var(--clr-light);margin-top:.75rem;text-align:center;">Respondo en menos de 24 horas en días laborables.</p>
-        </form>
-
-        <!-- INFO -->
-        <div>
-          <div class="contact-info-stack">
-            <div class="contact-info-item reveal">
-              <div class="contact-info-item__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 3.07 9.8a19.79 19.79 0 0 1-3.07-8.68A2 2 0 0 1 2 .84h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L6.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              </div>
-              <div>
-                <p class="contact-info-item__label">Teléfono</p>
-                <p class="contact-info-item__value"><a href="tel:+34XXXXXXXXX">XXX XXX XXX</a></p>
-              </div>
+        <div class="direction-card" id="busCard">
+          <span class="direction-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6v6"/><path d="M16 6v6"/><path d="M2 12h19.6"/><path d="M18 18h2a1 1 0 0 0 1-1V8c0-3-3-5-9-5s-9 2-9 5v9a1 1 0 0 0 1 1h2"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+          </span>
+          <div style="flex:1;">
+            <h5>Autobús</h5>
+            <p><span class="bus-origin">Madrid (Moncloa)</span> — 651, 652 o 655 → C. Granadilla <em>(30 min.)</em></p>
+            <div id="busDetail" class="direction-card__detail" hidden>
+              <p><span class="bus-origin">Villanueva del Pardillo / Villafranca del Castillo</span> — 626A → C. Granadilla <em>(20 min.)</em></p>
+              <p><span class="bus-origin">Villanueva de la Cañada</span> — 626 + 626A → C. Granadilla <em>(35 min.)</em></p>
+              <p><span class="bus-origin">Pozuelo de Alarcón</span> — 650B o 650A → Santo Tomás-Pza. Lealtad <em>(35–40 min.)</em></p>
+              <p><span class="bus-origin">Villaviciosa de Odón</span> — 567 → C. Francisco Umbral <em>(45 min.)</em></p>
             </div>
-            <div class="contact-info-item reveal reveal-delay-1">
-              <div class="contact-info-item__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              </div>
-              <div>
-                <p class="contact-info-item__label">Email</p>
-                <p class="contact-info-item__value"><a href="mailto:info@manuelafernandez-abogada.com">info@manuelafernandez-abogada.com</a></p>
-              </div>
-            </div>
-            <div class="contact-info-item reveal reveal-delay-2">
-              <div class="contact-info-item__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              </div>
-              <div>
-                <p class="contact-info-item__label">Dirección</p>
-                <p class="contact-info-item__value">C/ [Dirección], Majadahonda<br>28220 Madrid</p>
-              </div>
-            </div>
-            <div class="contact-info-item reveal reveal-delay-3">
-              <div class="contact-info-item__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              </div>
-              <div>
-                <p class="contact-info-item__label">Horario</p>
-                <p class="contact-info-item__value">Lun – Vie: 9:00 – 19:00<br>Consultas online disponibles</p>
-              </div>
-            </div>
+            <button class="bus-expand-btn" id="busExpandBtn" aria-expanded="false" aria-controls="busDetail" type="button">
+              <span id="busExpandLabel">Ver más rutas</span>
+            </button>
           </div>
+        </div>
 
-          <div style="margin-top:2.5rem;padding:1.75rem;background:var(--clr-cream);border-radius:var(--radius-lg);">
-            <p style="font-size:.85rem;font-weight:700;color:var(--clr-dark);margin-bottom:.75rem;">Confidencialidad garantizada</p>
-            <p style="font-size:.83rem;color:var(--clr-mid);line-height:1.75;">Toda la información que compartes está protegida por el secreto profesional del abogado. Ningún dato será divulgado a terceros sin tu consentimiento expreso.</p>
+        <div class="direction-card">
+          <span class="direction-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
+          </span>
+          <div>
+            <h5>En coche</h5>
+            <p>Acceso desde A-6, M-50, M-40, M-503, M-509 o M-505. Aparcamiento fácil y gratuito en la calle.</p>
           </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">Antes de pedir cita</span>
+        <h2 class="section-title">Preguntas frecuentes</h2>
+      </div>
+
+      <div class="faq reveal">
+
+        <div class="faq-card">
+          <button class="faq-card__q" type="button" aria-expanded="false">¿Cuánto cuesta la primera consulta?</button>
+          <div class="faq-card__a"><p>La primera consulta tiene un coste de 70 € y dura aproximadamente una hora. En esa sesión analizamos tu caso, te explico las opciones legales disponibles y, si decidimos seguir adelante, recibirás un presupuesto cerrado o un baremo claro de honorarios antes de empezar.</p></div>
+        </div>
+
+        <div class="faq-card">
+          <button class="faq-card__q" type="button" aria-expanded="false">¿Cuánto cuestan vuestros honorarios para llevar un caso?</button>
+          <div class="faq-card__a"><p>Depende del tipo de procedimiento y de su complejidad. Tras la primera consulta te entrego una propuesta económica clara, normalmente con presupuesto cerrado o por hitos. No empezamos a trabajar sin que conozcas y aceptes el coste por escrito.</p></div>
+        </div>
+
+        <div class="faq-card">
+          <button class="faq-card__q" type="button" aria-expanded="false">¿Puedo hacer la consulta online?</button>
+          <div class="faq-card__a"><p>Sí. La primera consulta puede ser presencial en el despacho de Majadahonda o por videoconferencia. Para clientes que viven fuera de la zona o tienen dificultad para desplazarse, la opción online funciona perfectamente para la mayoría de los asuntos.</p></div>
+        </div>
+
+        <div class="faq-card">
+          <button class="faq-card__q" type="button" aria-expanded="false">¿En cuánto tiempo respondes tras enviar el formulario?</button>
+          <div class="faq-card__a"><p>Me comprometo a responder en menos de 24 horas en días laborables. Si tu situación es urgente (detención, citación judicial, plazos que vencen), escríbeme directamente por WhatsApp o llámame al teléfono del despacho.</p></div>
+        </div>
+
+        <div class="faq-card">
+          <button class="faq-card__q" type="button" aria-expanded="false">¿La información que comparto es confidencial?</button>
+          <div class="faq-card__a"><p>Sí, absolutamente. Toda la información que compartas conmigo está protegida por el secreto profesional del abogado, una obligación deontológica recogida en el Estatuto General de la Abogacía. Ningún dato será divulgado a terceros sin tu consentimiento expreso.</p></div>
+        </div>
+
+        <div class="faq-card">
+          <button class="faq-card__q" type="button" aria-expanded="false">¿Puedo cancelar o cambiar la cita?</button>
+          <div class="faq-card__a"><p>Sí, siempre que lo comuniques con al menos 24 horas de antelación. Entiendo que pueden surgir imprevistos: la flexibilidad razonable forma parte de cómo trabajo.</p></div>
         </div>
 
       </div>
@@ -212,7 +476,7 @@
     <div class="footer__brand">
       <a href="/"><span class="footer__logo-name">Manuela Fernández</span><span class="footer__logo-sub">Abogada · Majadahonda · Madrid</span></a>
       <p>Despacho de abogada en Majadahonda con más de 10 años de experiencia en Derecho Penal, Civil, Familia, Administrativo y Violencia de Género.</p>
-      <p style="font-size:.73rem;color:rgba(255,255,255,.3);margin-top:.5rem;">Nº Col. M-XXXXX · Ilustre Colegio de Abogados de Madrid</p>
+      <p style="font-size:.73rem;color:rgba(255,255,255,.3);margin-top:.5rem;">Nº Col. 118769 · Ilustre Colegio de Abogados de Madrid</p>
     </div>
     <div class="footer__col"><h3>Servicios</h3><ul>
       <li><a href="/derecho-penal/">Derecho Penal</a></li>
@@ -228,9 +492,9 @@
       <li><a href="/contacto/">Contacto</a></li>
     </ul></div>
     <div class="footer__col"><h3>Contacto</h3><ul>
-      <li><a href="tel:+34XXXXXXXXX">XXX XXX XXX</a></li>
-      <li><a href="mailto:info@manuelafernandez-abogada.com">info@manuelafernandez-abogada.com</a></li>
-      <li><span>C/ [Dirección], Majadahonda<br>28220 Madrid</span></li>
+      <li><a href="tel:+34620402240">620 40 22 40</a></li>
+      <li><a href="mailto:manuela.fer.g@icam.es">manuela.fer.g@icam.es</a></li>
+      <li><span>C/ Granadilla, 22, local 4-1<br>28220 Majadahonda, Madrid</span></li>
     </ul></div>
   </div>
   <div class="container" style="padding-top:1.5rem;padding-bottom:1rem;border-top:1px solid rgba(255,255,255,.07);text-align:center;">
@@ -244,11 +508,11 @@
 
 <div class="contact-fab" id="contactFab">
   <div class="contact-fab__menu">
-    <a href="https://wa.me/34XXXXXXXXX" class="contact-fab__item" target="_blank" rel="noopener">
+    <a href="https://wa.me/34620402240" class="contact-fab__item" target="_blank" rel="noopener">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="#25d366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
       WhatsApp
     </a>
-    <a href="tel:+34XXXXXXXXX" class="contact-fab__item">
+    <a href="tel:+34620402240" class="contact-fab__item">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 3.07 9.8a19.79 19.79 0 0 1-3.07-8.68A2 2 0 0 1 2 .84h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L6.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
       Llamar
     </a>
@@ -259,5 +523,36 @@
 </div>
 
 <script src="/js/main.js" defer></script>
+<script>
+  // Bus expand
+  (function(){
+    var btn = document.getElementById('busExpandBtn');
+    if (!btn) return;
+    var detail = document.getElementById('busDetail');
+    var label = document.getElementById('busExpandLabel');
+    btn.addEventListener('click', function(){
+      var isHidden = detail.hidden;
+      detail.hidden = !isHidden;
+      btn.setAttribute('aria-expanded', isHidden);
+      label.textContent = isHidden ? 'Ver menos' : 'Ver más rutas';
+    });
+  })();
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-card__q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.faq-card');
+      var open = card.classList.contains('open');
+      document.querySelectorAll('.faq-card').forEach(function(c){
+        c.classList.remove('open');
+        c.querySelector('.faq-card__q').setAttribute('aria-expanded', 'false');
+      });
+      if (!open) {
+        card.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+</script>
 </body>
 </html>
