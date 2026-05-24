@@ -183,12 +183,13 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .why-visual__quote span { font-size: .68rem; color: var(--clr-gold-light); font-weight: 500; text-transform: uppercase; letter-spacing: .1em; }
 
 /* --- Process --- */
-.process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; position: relative; }
-.process-grid::before { content: ''; position: absolute; top: 2.5rem; left: calc(12.5% + 10px); right: calc(12.5% + 10px); height: 1px; background: var(--clr-line); z-index: 0; }
-.process-step { padding: 0 .5rem; position: relative; }
-.process-step__num { font-family: var(--ff-serif); font-size: 4.5rem; font-weight: 700; color: rgba(212,175,55,.35); line-height: 1; margin-bottom: 1rem; position: relative; z-index: 1; display: block; }
-.process-step__title { font-weight: 600; color: #fff; margin-bottom: .5rem; font-size: .9rem; }
-.process-step__text { font-size: .835rem; color: rgba(255,255,255,.65); line-height: 1.8; }
+.process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: 1rem; position: relative; }
+.process-grid::before { content: ''; position: absolute; top: 32px; left: calc(12.5% + 20px); right: calc(12.5% + 20px); height: 1px; background: linear-gradient(90deg, var(--clr-card-border), var(--clr-gold-light), var(--clr-card-border)); z-index: 0; }
+.process-step { text-align: center; position: relative; z-index: 1; padding: 0 .5rem; }
+.process-step__num { width: 64px; height: 64px; border-radius: 50%; background: var(--clr-primary-soft); border: 1.5px solid var(--clr-gold-light); box-shadow: 0 4px 14px rgba(0,0,0,.3); display: flex; align-items: center; justify-content: center; font-family: var(--ff-serif); font-size: 1.3rem; font-weight: 700; color: var(--clr-gold-light); margin: 0 auto 1.5rem; transition: var(--transition); }
+.process-step:hover .process-step__num { background: var(--clr-gold-light); color: var(--clr-primary); border-color: var(--clr-gold-light); transform: scale(1.08); }
+.process-step__title { font-family: var(--ff-serif); font-weight: 600; color: #fff; margin-bottom: .5rem; font-size: 1.05rem; }
+.process-step__text { font-size: .85rem; color: rgba(255,255,255,.65); line-height: 1.8; }
 
 /* --- About preview --- */
 .about-grid { display: grid; grid-template-columns: 400px 1fr; gap: 5rem; align-items: center; }
