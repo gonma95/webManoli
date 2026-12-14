@@ -47,6 +47,7 @@ Hay un único momento firmado: en la carga del inicio, el retrato se descubre co
 
 ## Reglas
 
+- Nada de palabras resaltadas en color o cursiva dentro de los titulares: el titular se lee seguido.
 - Nada de etiquetas pequeñas en mayúsculas encima de los títulos (se eliminaron `section-label` y `page-hero__badge`).
 - Nada de tiras de cifras grandes ni rejillas de tarjetas iguales con icono.
 - Ni testimonios ni cifras de resultados inventadas (ver PRODUCT.md).
