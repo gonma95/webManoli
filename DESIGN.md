@@ -5,7 +5,7 @@ Sistema visual de la web de Manuela Fernández, abogada. Referencia: despachos d
 ## Mundo
 
 - **Papel blanco** para leer y **campos de tinta azul marino** en las zonas de peso: hero de inicio, cabeceras de páginas interiores, bloque de llamada a la acción y pie.
-- **Un solo acento** (azul acero) para enlaces, foco y pequeños marcadores. Nada de dorados, degradados ni brillos.
+- **Dos acentos con funciones separadas.** Azul acero para lo interactivo (enlaces, foco). Dorado viejo como ornamento: filetes finos, comillas, numerales, viñetas, la placa del retrato y el *hover* sobre tinta. El dorado nunca va en cuerpo de texto, fondos grandes, degradados ni brillos.
 - **Esquinas rectas y filetes de 1px.** La estructura se dibuja con líneas, no con tarjetas.
 
 ## Color (tokens en `:root`)
@@ -20,7 +20,9 @@ Sistema visual de la web de Manuela Fernández, abogada. Referencia: despachos d
 | `--paper` / `--stone` | `#FFFFFF` / `#F1F3F6` | Fondo / secciones alternas |
 | `--text` / `--mid` / `--light` | `#1C2431` / `#485264` / `#5F6A7D` | Texto de cuerpo, secundario, terciario (AA sobre blanco y piedra) |
 | `--line` | `#D7DCE3` | Filetes |
-| `--accent` / `--accent-ink` | `#2A5A8A` / `#A9C1DB` | Acento sobre claro / sobre tinta |
+| `--accent` / `--accent-ink` | `#2A5A8A` / `#A9C1DB` | Acento interactivo sobre claro / sobre tinta |
+| `--gold` / `--gold-deep` | `#C6A15B` / `#8A6A2E` | Ornamento sobre tinta (7:1) / sobre papel (5:1) |
+| `--gold-line` | `rgba(198,161,91,.45)` | Filetes dorados sobre tinta |
 
 Los nombres antiguos (`--clr-gold-light`, `--clr-mid`, `--clr-cream`…) siguen definidos como alias porque los usan estilos en línea del HTML. Los nuevos estilos deben usar los tokens nuevos.
 
@@ -39,7 +41,7 @@ Caslon es la letra de la tradición documental americana; Public Sans es la tipo
 - **Índice de áreas (`.areas-grid` / `.area-card`):** filas separadas por filetes con tres columnas (título en Caslon · descripción · "Ver más"). Al pasar el ratón la fila se rellena de tinta y el contenido se desplaza con `transform`. Los iconos y números de las tarjetas antiguas quedan ocultos.
 - **Retrato (`.portrait`):** `<figure>` con `img/manuela-fernandez.webp` (y versión `-sm`) y un pie de foto sobre una placa de tinta. Si falta la imagen, `onerror` la retira y queda un monograma "MF" sobre `--ink-2`.
 - **Cita (`.pull-quote`), credenciales (`.bio-facts`, `.credentials`), proceso (`.process-step`)** se apoyan en filetes superiores de tinta, sin iconos.
-- **Página de servicio:** cabecera de tinta, cuerpo de unos 70 caracteres por línea, listas con marcador cuadrado de acento, cita entre dos filetes y preguntas frecuentes con un "+" que gira.
+- **Página de servicio:** cabecera de tinta, cuerpo de unos 70 caracteres por línea, listas con marcador cuadrado dorado, cita entre dos filetes y preguntas frecuentes con un "+" que gira.
 
 ## Movimiento
 
