@@ -26,7 +26,7 @@ Sitio estático (HTML + un único `css/styles.css` + `js/main.js`) desplegado en
 
 - Páginas: inicio, sobre mí, servicios, 5 áreas de práctica, abogada en Majadahonda, blog (vacío por ahora), contacto, aviso legal y política de privacidad.
 - Primera consulta: 70 €, ~1 hora, presencial u online.
-- Horario publicado incoherente entre páginas (schema vs. pie): pendiente de confirmar con la titular.
+- Horario: lunes a jueves 10:00–14:00 y 16:00–20:00; viernes 10:00–16:00.
 
 ## Brand Commitments
 
@@ -36,7 +36,7 @@ Sitio estático (HTML + un único `css/styles.css` + `js/main.js`) desplegado en
 ## Evidence on Hand
 
 - Datos reales: ICAM nº 118769; licenciada en Derecho por la UNED; miembro de AEAFA, Plataforma Familia & Derecho, Asociación Española de Abogados Especializados en Responsabilidad Civil y Seguro y Asociación Española de Derecho Sanitario; inscrita en el Registro de Mediadores del Ministerio de Justicia; más de 10 años de ejercicio.
-- Foto profesional de la abogada: existe, pendiente de copiar a `img/manuela-fernandez.jpg`.
+- Foto de la abogada en su despacho: `img/manuela-fernandez.webp` (720×900, recorte 4:5 de la original de 900×900 de webVienca) y `img/manuela-fernandez-sm.webp`.
 - No hay testimonios, casos ni cifras de resultados: no inventarlos.
 
 ## Product Principles

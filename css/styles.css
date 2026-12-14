@@ -179,7 +179,7 @@ html { scrollbar-color: #A7B0BE var(--stone); scrollbar-width: thin; }
 /* Retrato */
 .portrait { position: relative; margin: 0; background: var(--ink-2); overflow: hidden; isolation: isolate; }
 .portrait::before { content: 'MF'; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: var(--ff-display); font-size: clamp(7rem, 16vw, 15rem); letter-spacing: -.04em; color: rgba(255,255,255,.07); z-index: -1; }
-.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
 .portrait figcaption { position: absolute; left: 0; bottom: 0; background: var(--ink); color: #fff; padding: 1.1rem 1.5rem 1.15rem; max-width: 85%; }
 .portrait__name { display: block; font-family: var(--ff-serif); font-size: 1.15rem; line-height: 1.3; }
 .portrait__role { display: block; font-size: .72rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--on-ink-low); margin-top: .3rem; }
