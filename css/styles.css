@@ -142,8 +142,8 @@ html { scrollbar-color: #A7B0BE var(--stone); scrollbar-width: thin; }
 .navbar__nav > li > .navbar__link:not(.navbar__cta)::after { content: ''; position: absolute; left: .85rem; right: .85rem; bottom: .45rem; height: 2px; background: var(--gold-deep); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease-out); }
 .navbar__nav > li > .navbar__link:not(.navbar__cta):hover::after,
 .navbar__nav > li > .navbar__link[aria-current="page"]:not(.navbar__cta)::after { transform: scaleX(1); }
-.navbar__cta { background: var(--ink); color: #fff !important; padding: .9rem 1.4rem !important; margin-left: 1rem; transition: background-color .3s var(--ease-out); }
-.navbar__cta:hover { background: var(--accent); }
+.navbar__cta { background: var(--gold); color: var(--ink) !important; padding: .9rem 1.4rem !important; margin-left: 1rem; transition: background-color .3s var(--ease-out), color .3s var(--ease-out); }
+.navbar__cta:hover { background: var(--gold-deep); color: #fff !important; }
 
 /* Dropdown */
 .navbar__has-dropdown { position: relative; }
