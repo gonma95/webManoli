@@ -240,8 +240,7 @@ function initCookieBanner() {
   banner.id = 'cookieBanner';
   banner.innerHTML =
     '<div class="container cookie-banner__inner">' +
-      '<span class="cookie-banner__icon">🍪</span>' +
-      '<p class="cookie-banner__text">' +
+            '<p class="cookie-banner__text">' +
         'Usamos cookies propias y de terceros para mejorar tu experiencia y analizar el tráfico. Puedes aceptarlas todas, configurarlas o rechazar las no esenciales. ' +
         '<a href="/politica-de-privacidad/#cookies">Política de cookies</a>' +
       '</p>' +

@@ -14,8 +14,8 @@
   <meta property="og:image" content="https://manuelafernandez-abogada.com/img/og-image.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"></noscript>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700&display=swap"></noscript>
   <link rel="stylesheet" href="/css/styles.css">
   <style>
     .layout-blog { display: grid; grid-template-columns: 1fr 320px; gap: 3rem; align-items: start; }
@@ -31,7 +31,7 @@
       width: 72px;
       height: 72px;
       border-radius: 50%;
-      background: rgba(255,255,255,.04);
+      background: var(--stone);
       border: 1px solid var(--clr-card-border);
       display: flex;
       align-items: center;
@@ -40,8 +40,8 @@
     }
     .blog-empty__icon [data-lucide] { width: 28px; height: 28px; stroke: var(--clr-gold-light); stroke-width: 1.4; fill: none; }
     .blog-empty__label { display: inline-block; font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .18em; color: var(--clr-gold-light); margin-bottom: 1rem; }
-    .blog-empty h2 { font-family: var(--ff-serif); font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 600; color: #fff; line-height: 1.2; margin-bottom: 1rem; }
-    .blog-empty p { font-size: .95rem; color: rgba(255,255,255,.65); line-height: 1.85; max-width: 520px; margin: 0 auto 2rem; }
+    .blog-empty h2 { font-family: var(--ff-serif); font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 600; color: var(--ink); line-height: 1.2; margin-bottom: 1rem; }
+    .blog-empty p { font-size: .95rem; color: var(--clr-mid); line-height: 1.85; max-width: 520px; margin: 0 auto 2rem; }
 
     .blog-empty__topics { display: flex; flex-wrap: wrap; gap: .55rem; justify-content: center; max-width: 540px; margin: 0 auto 2.25rem; }
     .topic-chip {
@@ -49,8 +49,8 @@
       align-items: center;
       gap: .4rem;
       font-size: .78rem;
-      color: rgba(255,255,255,.7);
-      background: rgba(255,255,255,.03);
+      color: var(--clr-mid);
+      background: var(--stone);
       border: 1px solid var(--clr-card-border);
       padding: .35rem .85rem;
       border-radius: 50px;
@@ -60,16 +60,16 @@
     .blog-empty__actions { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
 
     .sidebar-card { background: transparent; border: 1px solid var(--clr-card-border); border-radius: var(--radius-lg); padding: 1.75rem; }
-    .sidebar-card h4 { font-family: var(--ff-serif); font-size: 1.05rem; font-weight: 600; color: #fff; margin-bottom: 1rem; padding-bottom: .75rem; border-bottom: 1px solid var(--clr-card-border); }
+    .sidebar-card h4 { font-family: var(--ff-serif); font-size: 1.05rem; font-weight: 600; color: var(--ink); margin-bottom: 1rem; padding-bottom: .75rem; border-bottom: 1px solid var(--clr-card-border); }
     .sidebar-card h4 em { font-style: normal; color: var(--clr-gold-light); }
-    .sidebar-card p { font-size: .88rem; color: rgba(255,255,255,.65); line-height: 1.75; margin-bottom: 1.25rem; }
+    .sidebar-card p { font-size: .88rem; color: var(--clr-mid); line-height: 1.75; margin-bottom: 1.25rem; }
     .sidebar-card .btn { width: 100%; justify-content: center; }
 
     .blog-sidebar { position: sticky; top: calc(var(--nav-h) + 20px); display: flex; flex-direction: column; gap: 1.25rem; }
 
     .areas-list { display: flex; flex-direction: column; gap: .25rem; }
-    .areas-list a { font-size: .85rem; color: rgba(255,255,255,.7); padding: .5rem .65rem; border-radius: var(--radius); transition: var(--transition); display: flex; align-items: center; gap: .55rem; }
-    .areas-list a:hover { color: #fff; background: rgba(255,255,255,.05); }
+    .areas-list a { font-size: .85rem; color: var(--clr-mid); padding: .5rem .65rem; border-radius: var(--radius); transition: var(--transition); display: flex; align-items: center; gap: .55rem; }
+    .areas-list a:hover { color: #fff; background: var(--stone); }
     .areas-list a [data-lucide] { width: 14px; height: 14px; stroke: var(--clr-gold-light); stroke-width: 1.6; fill: none; flex-shrink: 0; }
 
     @media (max-width: 1024px) {
@@ -139,7 +139,6 @@
         <span style="color:rgba(255,255,255,.7);">Blog</span>
       </nav>
       <div class="page-hero__inner" style="margin-top:1.5rem;">
-        <span class="page-hero__badge">Próximamente</span>
         <h1 class="page-hero__title">Blog <em style="font-style:italic;color:var(--clr-gold-light);font-weight:400;">jurídico</em></h1>
         <p class="page-hero__text">Un espacio para explicar el derecho en lenguaje claro: novedades legislativas, dudas frecuentes y guías prácticas escritas desde la experiencia en los juzgados.</p>
       </div>
@@ -157,7 +156,6 @@
             <div class="blog-empty__icon">
               <i data-lucide="feather"></i>
             </div>
-            <span class="blog-empty__label">En preparación</span>
             <h2>Estoy redactando los primeros artículos</h2>
             <p>De momento el blog está vacío. Pronto encontrarás aquí guías prácticas, análisis de novedades y respuestas a las preguntas que más recibo en consulta.</p>
 

@@ -40,8 +40,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"></noscript>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700&display=swap"></noscript>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
@@ -97,135 +97,63 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="container">
-      <div class="hero__grid">
-        <div class="hero__content">
-          <div class="hero__eyebrow">
-            <span class="hero__eyebrow-line"></span>
-            <span class="hero__eyebrow-text">Abogada en Majadahonda · Madrid</span>
-          </div>
-          <h1 class="hero__title">
-            Tu defensa legal,<br>
-            con <em>dedicación</em><br>y experiencia
-          </h1>
-          <div class="hero__rule"></div>
-          <p class="hero__text">Soy Manuela Fernández, abogada con más de 10 años de ejercicio en Majadahonda. Acompaño a personas y familias en procesos penales, civiles, de familia y en situaciones de violencia de género, con rigor jurídico y atención cercana.</p>
-          <div class="hero__actions">
-            <a href="/contacto/" class="btn btn-primary">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-              Reservar primera consulta
-            </a>
-            <a href="/servicios/" class="btn btn-outline--white">Ver áreas de práctica</a>
-          </div>
-          <div class="hero__trust">
-            <div class="hero__trust-item">
-              <span class="hero__trust-num">10+</span>
-              <span class="hero__trust-label">Años de ejercicio</span>
-            </div>
-            <div class="hero__trust-item">
-              <span class="hero__trust-num">5</span>
-              <span class="hero__trust-label">Áreas de práctica</span>
-            </div>
-            <div class="hero__trust-item">
-              <span class="hero__trust-num">100%</span>
-              <span class="hero__trust-label">Atención personalizada</span>
-            </div>
-          </div>
+    <div class="hero__grid">
+      <div class="hero__content">
+        <h1 class="hero__title">Tu defensa legal, con <em>dedicación</em> y experiencia</h1>
+        <p class="hero__text">Soy Manuela Fernández, abogada con más de 10 años de ejercicio en Majadahonda. Acompaño a personas y familias en procesos penales, civiles, de familia y en situaciones de violencia de género, con rigor jurídico y atención cercana.</p>
+        <div class="hero__actions">
+          <a href="/contacto/" class="btn btn-primary">Reservar primera consulta</a>
+          <a href="/servicios/" class="link-arrow">Áreas de práctica <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
         </div>
-        <div class="hero__image-wrap">
-          <div aria-hidden="true" class="hero__decor">M</div>
-          <div class="hero__img-card">
-            <div class="hero__img-card-placeholder">
-              <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a6 6 0 0 1 12 0v2"/></svg>
-              <span style="font-size:.78rem;padding:0 1.5rem;text-align:center;">Sustituir con foto<br>de Manuela Fernández</span>
-            </div>
-            <div class="hero__img-caption">
-              <span class="hero__img-caption-name">Manuela Fernández</span>
-              <span class="hero__img-caption-role">Abogada · Colegiada ICAM</span>
-            </div>
-          </div>
-        </div>
+        <ul class="hero__facts">
+          <li><strong>Colegiada ICAM</strong> nº 118769</li>
+          <li><strong>Más de 10 años</strong> de ejercicio</li>
+          <li><strong>Primera consulta</strong> 70 €</li>
+          <li><strong>Majadahonda</strong> y online</li>
+        </ul>
       </div>
+      <figure class="portrait">
+        <img src="/img/manuela-fernandez.jpg" alt="Manuela Fernández, abogada en Majadahonda" width="1200" height="1500" fetchpriority="high" onerror="this.remove()">
+        <figcaption><span class="portrait__name">Manuela Fernández</span><span class="portrait__role">Abogada · Majadahonda</span></figcaption>
+      </figure>
     </div>
   </section>
-
-  <!-- STATS -->
-  <div class="stats-strip">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="stat-item reveal">
-          <span class="stat-item__num">10+</span>
-          <span class="stat-item__label">Años de ejercicio</span>
-        </div>
-        <div class="stat-item reveal reveal-delay-1">
-          <span class="stat-item__num">5</span>
-          <span class="stat-item__label">Especialidades</span>
-        </div>
-        <div class="stat-item reveal reveal-delay-2">
-          <span class="stat-item__num">100%</span>
-          <span class="stat-item__label">Atención personal</span>
-        </div>
-        <div class="stat-item reveal reveal-delay-3">
-          <span class="stat-item__num">70 €</span>
-          <span class="stat-item__label">Primera consulta</span>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <!-- ÁREAS DE PRÁCTICA -->
   <section class="section" id="servicios">
     <div class="container">
       <div class="section-header">
-        <span class="section-label">Áreas de práctica</span>
-        <h2 class="section-title">Especialidades jurídicas</h2>
+        <h2 class="section-title">Áreas de práctica</h2>
         <p class="section-subtitle">Cada caso es único. Ofrezco asesoramiento integral en las principales ramas del derecho con un enfoque práctico y orientado a resultados.</p>
       </div>
       <div class="areas-grid">
-
-        <a href="/derecho-penal/" class="area-card reveal">
-          <span class="area-card__num">01</span>
+        <a href="/derecho-penal/" class="area-card">
           <h3 class="area-card__title">Derecho Penal</h3>
           <p class="area-card__text">Defensa y representación en todo tipo de procesos penales: delitos contra las personas, patrimoniales, tráfico, violencia doméstica y más.</p>
-          <span class="area-card__arrow">Más información →</span>
+          <span class="area-card__arrow">Más información</span>
         </a>
-
-        <a href="/derecho-civil/" class="area-card reveal reveal-delay-1">
-          <span class="area-card__num">02</span>
+        <a href="/derecho-civil/" class="area-card">
           <h3 class="area-card__title">Derecho Civil</h3>
           <p class="area-card__text">Contratos, reclamaciones de deuda, responsabilidad civil, arrendamientos, herencias y todo tipo de litigios entre particulares y empresas.</p>
-          <span class="area-card__arrow">Más información →</span>
+          <span class="area-card__arrow">Más información</span>
         </a>
-
-        <a href="/derecho-familia/" class="area-card reveal reveal-delay-2">
-          <span class="area-card__num">03</span>
+        <a href="/derecho-familia/" class="area-card">
           <h3 class="area-card__title">Derecho de Familia</h3>
           <p class="area-card__text">Divorcios, separaciones, custodia de menores, pensiones alimenticias, régimen de visitas, tutelas y procesos sucesorios.</p>
-          <span class="area-card__arrow">Más información →</span>
+          <span class="area-card__arrow">Más información</span>
         </a>
-
-        <a href="/derecho-administrativo/" class="area-card reveal reveal-delay-1">
-          <span class="area-card__num">04</span>
+        <a href="/derecho-administrativo/" class="area-card">
           <h3 class="area-card__title">Derecho Administrativo</h3>
           <p class="area-card__text">Reclamaciones contra la Administración Pública: responsabilidad patrimonial, recursos contencioso-administrativos y silencio administrativo.</p>
-          <span class="area-card__arrow">Más información →</span>
+          <span class="area-card__arrow">Más información</span>
         </a>
-
-        <a href="/violencia-de-genero/" class="area-card reveal reveal-delay-2">
-          <span class="area-card__num">05</span>
+        <a href="/violencia-de-genero/" class="area-card">
           <h3 class="area-card__title">Violencia de Género</h3>
           <p class="area-card__text">Acompañamiento jurídico a víctimas: medidas de protección, órdenes de alejamiento, procedimiento penal y acceso a recursos especializados.</p>
-          <span class="area-card__arrow">Más información →</span>
+          <span class="area-card__arrow">Más información</span>
         </a>
-
-        <a href="/contacto/" class="area-card reveal reveal-delay-3" style="background:var(--clr-primary-soft);">
-          <span class="area-card__num" style="color:rgba(255,255,255,.15);">06</span>
-          <h3 class="area-card__title" style="color:#fff;">¿Tu caso no está aquí?</h3>
-          <p class="area-card__text" style="color:rgba(255,255,255,.5);">Cuéntame tu caso. Si no es un asunto que pueda llevar yo directamente, te derivaré con el profesional adecuado.</p>
-          <span class="area-card__arrow" style="color:var(--clr-accent-light);">Contactar →</span>
-        </a>
-
       </div>
+      <p class="areas-note">¿Tu caso no está aquí? <a href="/contacto/">Cuéntamelo</a>. Si no es un asunto que pueda llevar yo directamente, te derivaré con el profesional adecuado.</p>
     </div>
   </section>
 
@@ -233,55 +161,30 @@
   <section class="section section--alt" id="por-que">
     <div class="container">
       <div class="why-grid">
+        <blockquote class="pull-quote">
+          <p>El objetivo no es solo ganar el caso, sino que mi cliente comprenda qué está pasando y tome decisiones informadas en cada etapa del proceso.</p>
+          <cite>Manuela Fernández</cite>
+        </blockquote>
         <div>
-          <div class="section-header">
-            <span class="section-label">¿Por qué elegirme?</span>
-            <h2 class="section-title">Una abogada que se implica en tu caso</h2>
-            <p class="section-subtitle">No soy un despacho grande con expedientes numerados. Cada cliente recibe mi atención directa y personal desde el primer momento.</p>
-          </div>
-          <div class="why-list">
-            <div class="why-item reveal">
-              <div class="why-item__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-              </div>
-              <div>
-                <p class="why-item__title">Más de 10 años de experiencia</p>
-                <p class="why-item__text">Amplia trayectoria en los juzgados de Madrid, con conocimiento profundo de los procedimientos y los plazos que marcan la diferencia en cada caso.</p>
-              </div>
+          <h2 class="section-title">Una abogada que se implica en tu caso</h2>
+          <p class="section-subtitle">No soy un despacho grande con expedientes numerados. Cada cliente recibe mi atención directa y personal desde el primer momento.</p>
+          <div class="why-list" style="margin-top:2.5rem;">
+            <div class="why-item">
+              <p class="why-item__title">Más de 10 años de experiencia</p>
+              <p class="why-item__text">Amplia trayectoria en los juzgados de Madrid, con conocimiento profundo de los procedimientos y los plazos que marcan la diferencia en cada caso.</p>
             </div>
-            <div class="why-item reveal reveal-delay-1">
-              <div class="why-item__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-              </div>
-              <div>
-                <p class="why-item__title">Trato cercano y transparente</p>
-                <p class="why-item__text">Te explico el estado de tu caso en un lenguaje comprensible. Sin tecnicismos innecesarios, sin sorpresas en los honorarios.</p>
-              </div>
+            <div class="why-item">
+              <p class="why-item__title">Trato cercano y transparente</p>
+              <p class="why-item__text">Te explico el estado de tu caso en un lenguaje comprensible. Sin tecnicismos innecesarios, sin sorpresas en los honorarios.</p>
             </div>
-            <div class="why-item reveal reveal-delay-2">
-              <div class="why-item__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-              </div>
-              <div>
-                <p class="why-item__title">Estrategia enfocada a resultados</p>
-                <p class="why-item__text">Analizo cada expediente en profundidad para diseñar la mejor estrategia jurídica posible, anticipándome a los movimientos de la otra parte.</p>
-              </div>
+            <div class="why-item">
+              <p class="why-item__title">Estrategia enfocada a resultados</p>
+              <p class="why-item__text">Analizo cada expediente en profundidad para diseñar la mejor estrategia jurídica posible, anticipándome a los movimientos de la otra parte.</p>
             </div>
-            <div class="why-item reveal reveal-delay-3">
-              <div class="why-item__icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              </div>
-              <div>
-                <p class="why-item__title">Confidencialidad absoluta</p>
-                <p class="why-item__text">Toda la información que compartes conmigo está protegida por el secreto profesional. Tu privacidad es una prioridad, no una formalidad.</p>
-              </div>
+            <div class="why-item">
+              <p class="why-item__title">Confidencialidad absoluta</p>
+              <p class="why-item__text">Toda la información que compartes conmigo está protegida por el secreto profesional. Tu privacidad es una prioridad, no una formalidad.</p>
             </div>
-          </div>
-        </div>
-        <div class="why-visual">
-          <div class="why-visual__quote">
-            <p>"El objetivo no es solo ganar el caso, sino que mi cliente comprenda qué está pasando y tome decisiones informadas en cada etapa del proceso."</p>
-            <span>— Manuela Fernández, Abogada</span>
           </div>
         </div>
       </div>
@@ -291,33 +194,32 @@
   <!-- PROCESO DE TRABAJO -->
   <section class="section">
     <div class="container">
-      <div class="section-header section-header--center">
-        <span class="section-label">Cómo trabajo</span>
+      <div class="section-header">
         <h2 class="section-title">Del primer contacto a la resolución</h2>
         <p class="section-subtitle">Un proceso claro y estructurado para que sepas en todo momento dónde está tu caso.</p>
       </div>
-      <div class="process-grid">
-        <div class="process-step reveal">
+      <ol class="process-grid">
+        <li class="process-step reveal">
           <div class="process-step__num">01</div>
           <h3 class="process-step__title">Primera consulta (70 €)</h3>
           <p class="process-step__text">Una sesión de aproximadamente una hora en la que me cuentas tu situación, evalúo los hechos y te explico qué opciones tienes. Presencial u online, con total confidencialidad.</p>
-        </div>
-        <div class="process-step reveal reveal-delay-1">
+        </li>
+        <li class="process-step reveal reveal-delay-1">
           <div class="process-step__num">02</div>
           <h3 class="process-step__title">Análisis del caso</h3>
           <p class="process-step__text">Estudio en detalle la documentación, los plazos legales y las opciones disponibles para diseñar la estrategia más adecuada.</p>
-        </div>
-        <div class="process-step reveal reveal-delay-2">
+        </li>
+        <li class="process-step reveal reveal-delay-2">
           <div class="process-step__num">03</div>
           <h3 class="process-step__title">Actuación jurídica</h3>
           <p class="process-step__text">Redacto escritos, presento recursos, negocio acuerdos o te represento en juicio, manteniéndote informado en todo momento.</p>
-        </div>
-        <div class="process-step reveal reveal-delay-3">
+        </li>
+        <li class="process-step reveal reveal-delay-3">
           <div class="process-step__num">04</div>
           <h3 class="process-step__title">Resolución y seguimiento</h3>
           <p class="process-step__text">Obtenida la resolución, te explico el resultado y, si es necesario, acompaño en la ejecución o en un posible recurso.</p>
-        </div>
-      </div>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -325,41 +227,20 @@
   <section class="section section--alt" id="sobre-mi">
     <div class="container">
       <div class="about-grid">
-        <div class="about-image">
-          <div class="about-image__frame">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a6 6 0 0 1 12 0v2"/></svg>
-            <span style="font-size:.78rem;color:var(--clr-light);">Foto de Manuela Fernández</span>
-          </div>
-          <div class="about-image__badge">
-            <span class="about-image__badge-num">10+</span>
-            <span class="about-image__badge-text">Años de ejercicio</span>
-          </div>
-        </div>
         <div>
-          <span class="section-label">Sobre mí</span>
-          <h2 class="section-title">Manuela Fernández,<br>tu abogada en Majadahonda</h2>
-          <p style="font-size:.95rem;color:var(--clr-mid);line-height:1.9;margin-bottom:1.25rem;">Soy abogada colegiada en el Ilustre Colegio de Abogados de Madrid con más de una década de experiencia en los juzgados de Madrid. Empecé mi carrera centrada en el Derecho Penal y de Familia, áreas en las que me formé con pasión porque creo que el derecho tiene que estar al servicio de las personas en sus momentos más difíciles.</p>
-          <p style="font-size:.95rem;color:var(--clr-mid);line-height:1.9;margin-bottom:1.75rem;">Con el tiempo amplié mi práctica al Derecho Civil, Administrativo y a la atención especializada a víctimas de violencia de género. Hoy llevo un despacho propio en Majadahonda donde puedo dedicar el tiempo y la atención que cada caso merece.</p>
-          <div class="credentials">
-            <div class="credential">
-              <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-              Licenciada en Derecho — Universidad [Nombre]
-            </div>
-            <div class="credential">
-              <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-              Colegiada ICAM · Nº Col. 118769
-            </div>
-            <div class="credential">
-              <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-              Formación especializada en Violencia de Género
-            </div>
-            <div class="credential">
-              <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-              Atención presencial en Majadahonda y online
-            </div>
-          </div>
-          <div style="margin-top:2rem;">
-            <a href="/sobre-mi/" class="btn btn-primary">Conocer más sobre mí</a>
+          <h2 class="section-title">Manuela Fernández, tu abogada en Majadahonda</h2>
+        </div>
+        <div class="about-copy">
+          <p>Soy abogada colegiada en el Ilustre Colegio de Abogados de Madrid con más de una década de experiencia en los juzgados de Madrid. Empecé mi carrera centrada en el Derecho Penal y de Familia, áreas en las que me formé con pasión porque creo que el derecho tiene que estar al servicio de las personas en sus momentos más difíciles.</p>
+          <p>Con el tiempo amplié mi práctica al Derecho Civil, Administrativo y a la atención especializada a víctimas de violencia de género. Hoy llevo un despacho propio en Majadahonda donde puedo dedicar el tiempo y la atención que cada caso merece.</p>
+          <dl class="bio-facts">
+            <div><dt>Formación</dt><dd>Licenciada en Derecho por la UNED</dd></div>
+            <div><dt>Colegiación</dt><dd>ICAM · Nº Col. 118769</dd></div>
+            <div><dt>Especialización</dt><dd>Formación especializada en Violencia de Género</dd></div>
+            <div><dt>Atención</dt><dd>Presencial en Majadahonda y online</dd></div>
+          </dl>
+          <div style="margin-top:2.5rem;">
+            <a href="/sobre-mi/" class="btn btn-outline">Conocer más sobre mí</a>
           </div>
         </div>
       </div>
@@ -376,29 +257,28 @@
         </div>
         <div class="cta-banner__actions">
           <a href="/contacto/" class="btn btn-primary">Reservar consulta</a>
-          <a href="tel:+34620402240" class="btn btn-outline--white">Llamar ahora</a>
+          <a href="tel:+34620402240" class="btn btn-outline--white">Llamar: 620 40 22 40</a>
         </div>
       </div>
     </div>
   </div>
 
   <!-- ZONA LOCAL SEO -->
-  <section class="section" style="padding-bottom:40px;">
+  <section class="section">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="section-label">Dónde ejercemos</span>
         <h2 class="section-title">Abogada en Majadahonda y alrededores</h2>
         <p class="section-subtitle">Despacho en Majadahonda con atención presencial y online para clientes de toda la zona noroeste de Madrid.</p>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin-top:1rem;">
-        <a href="/abogada-majadahonda/" style="display:inline-block;padding:.5rem 1.1rem;border:1px solid var(--clr-card-border);border-radius:50px;font-size:.85rem;color:rgba(255,255,255,.7);transition:all .2s;" onmouseover="this.style.borderColor='var(--clr-accent-light)';this.style.color='var(--clr-accent-light)'" onmouseout="this.style.borderColor='var(--clr-card-border)';this.style.color='rgba(255,255,255,.7)'">Majadahonda</a>
-        <span style="display:inline-block;padding:.5rem 1.1rem;border:1px solid var(--clr-sand);border-radius:50px;font-size:.85rem;color:var(--clr-mid);">Las Rozas</span>
-        <span style="display:inline-block;padding:.5rem 1.1rem;border:1px solid var(--clr-sand);border-radius:50px;font-size:.85rem;color:var(--clr-mid);">Pozuelo de Alarcón</span>
-        <span style="display:inline-block;padding:.5rem 1.1rem;border:1px solid var(--clr-sand);border-radius:50px;font-size:.85rem;color:var(--clr-mid);">Boadilla del Monte</span>
-        <span style="display:inline-block;padding:.5rem 1.1rem;border:1px solid var(--clr-sand);border-radius:50px;font-size:.85rem;color:var(--clr-mid);">Villanueva del Pardillo</span>
-        <span style="display:inline-block;padding:.5rem 1.1rem;border:1px solid var(--clr-sand);border-radius:50px;font-size:.85rem;color:var(--clr-mid);">Villafranca del Castillo</span>
-        <span style="display:inline-block;padding:.5rem 1.1rem;border:1px solid var(--clr-sand);border-radius:50px;font-size:.85rem;color:var(--clr-mid);">Madrid</span>
-      </div>
+      <ul class="towns">
+        <li><a href="/abogada-majadahonda/">Majadahonda</a></li>
+        <li>Las Rozas</li>
+        <li>Pozuelo de Alarcón</li>
+        <li>Boadilla del Monte</li>
+        <li>Villanueva del Pardillo</li>
+        <li>Villafranca del Castillo</li>
+        <li>Madrid</li>
+      </ul>
     </div>
   </section>
 
@@ -441,7 +321,7 @@
         <li><a href="tel:+34620402240">620 40 22 40</a></li>
         <li><a href="mailto:manuela.fer.g@icam.es">manuela.fer.g@icam.es</a></li>
         <li><span>C/ Granadilla, 22, local 4-1<br>28220 Majadahonda, Madrid</span></li>
-        <li><span style="font-size:.78rem;color:rgba(255,255,255,.35);">Lun–Vie: 9:00–19:00</span></li>
+        <li><span>Lun–Vie: 9:00–19:00</span></li>
       </ul>
     </div>
   </div>

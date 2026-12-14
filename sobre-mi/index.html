@@ -25,8 +25,8 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"></noscript>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;500;600;700&display=swap"></noscript>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
@@ -72,7 +72,6 @@
     <div class="container">
       <nav class="breadcrumb"><a href="/">Inicio</a><span>/</span><span style="color:rgba(255,255,255,.7);">Sobre mí</span></nav>
       <div class="page-hero__inner" style="margin-top:1.5rem;">
-        <span class="page-hero__badge">Conoce a tu abogada</span>
         <h1 class="page-hero__title">Manuela Fernández,<br>abogada en Majadahonda</h1>
         <p class="page-hero__text">Más de 10 años defendiendo los derechos de personas y familias en los juzgados de Madrid con rigor, cercanía y compromiso.</p>
       </div>
@@ -84,17 +83,12 @@
     <div class="container">
       <div class="about-grid">
         <div class="about-image">
-          <div class="about-image__frame" style="min-height:480px;">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a6 6 0 0 1 12 0v2"/></svg>
-            <span style="font-size:.78rem;color:var(--clr-light);padding:0 2rem;text-align:center;">Sustituir con foto<br>de Manuela Fernández</span>
-          </div>
-          <div class="about-image__badge">
-            <span class="about-image__badge-num">10+</span>
-            <span class="about-image__badge-text">Años de ejercicio</span>
-          </div>
+          <figure class="portrait">
+            <img src="/img/manuela-fernandez.jpg" alt="Manuela Fernández, abogada" width="1200" height="1500" loading="lazy" onerror="this.remove()">
+            <figcaption><span class="portrait__name">Manuela Fernández</span><span class="portrait__role">ICAM · Nº Col. 118769</span></figcaption>
+          </figure>
         </div>
         <div>
-          <span class="section-label">Mi trayectoria</span>
           <h2 class="section-title">El derecho al servicio de las personas</h2>
           <p style="font-size:.95rem;color:var(--clr-mid);line-height:1.9;margin-bottom:1.25rem;">Soy Manuela, abogada especialista en Derecho Penal y Derecho de Familia. Para mí, ejercer la abogacía significa asumir la responsabilidad de defender los intereses de cada cliente con rigor, estrategia y absoluta confidencialidad. Mi trabajo se basa en la confianza, el estudio detallado de cada caso y la búsqueda de soluciones eficaces.</p>
           <p style="font-size:.95rem;color:var(--clr-mid);line-height:1.9;margin-bottom:1.25rem;">Creo en una forma de ejercer la abogacía basada en la cercanía y la comunicación. Escuchar, explicar con claridad y acompañar al cliente durante todo el proceso son pilares esenciales de mi manera de trabajar. Trabajo cada asunto con implicación, transparencia y atención al detalle, buscando siempre la mejor solución para el cliente.</p>
@@ -127,22 +121,18 @@
   <section class="section section--alt">
     <div class="container">
       <div class="section-header section-header--center">
-        <span class="section-label">Mis valores</span>
         <h2 class="section-title">Lo que guía mi forma de ejercer</h2>
       </div>
-      <div class="areas-grid" style="grid-template-columns:repeat(3,1fr);">
-        <div class="area-card reveal" style="cursor:default;">
-          <div class="area-card__icon"><i data-lucide="scale"></i></div>
+      <div class="areas-grid">
+        <div class="area-card reveal">
           <h3 class="area-card__title">Rigor jurídico</h3>
           <p class="area-card__text">Cada argumento está fundamentado. El análisis legal exhaustivo marca la diferencia entre una defensa sólida y una débil. No improviso.</p>
         </div>
-        <div class="area-card reveal reveal-delay-1" style="cursor:default;">
-          <div class="area-card__icon"><i data-lucide="ear"></i></div>
+        <div class="area-card reveal reveal-delay-1">
           <h3 class="area-card__title">Cercanía y escucha</h3>
           <p class="area-card__text">Antes de ser un problema jurídico, cada caso es una situación humana. Escucho, entiendo el contexto completo y acompaño más allá de los papeles.</p>
         </div>
-        <div class="area-card reveal reveal-delay-2" style="cursor:default;">
-          <div class="area-card__icon"><i data-lucide="eye"></i></div>
+        <div class="area-card reveal reveal-delay-2">
           <h3 class="area-card__title">Transparencia</h3>
           <p class="area-card__text">Te explico el estado del caso, las probabilidades reales y los honorarios de forma clara. Sin promesas vacías ni sorpresas al final.</p>
         </div>
