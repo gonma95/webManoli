@@ -456,9 +456,17 @@ a.area-card:hover .area-card__arrow { color: var(--accent-ink); }
   .navbar__hamburger { display: flex; }
   .navbar__logo-name { font-size: 1.35rem; }
   .hero__grid { grid-template-columns: 1fr; min-height: 0; max-height: none; }
-  .hero__content { padding: clamp(3rem, 8vw, 4.5rem) var(--gutter) 3rem; }
+  /* Móvil: título, texto y botones; después la foto; los datos cierran la cabecera */
+  .hero__content { display: contents; }
+  .hero__title, .hero__text, .hero__actions, .hero__facts { margin-left: var(--gutter); margin-right: var(--gutter); }
+  .hero__title { order: 1; margin-top: clamp(2.5rem, 8vw, 4.5rem); }
+  .hero__text { order: 2; }
+  .hero__actions { order: 3; margin-bottom: 2.75rem; }
+  .hero .portrait { order: 4; }
+  .hero__facts { order: 5; margin-top: 2.25rem; margin-bottom: 3rem; }
   .hero__title { max-width: 16ch; }
-  .hero .portrait { height: auto; aspect-ratio: 4 / 5; max-height: 82svh; }
+  .hero .portrait { height: auto; aspect-ratio: 1 / 1; max-height: 70svh; }
+  .hero .portrait img { object-position: 50% 88%; }
   .why-grid, .about-grid { grid-template-columns: 1fr; }
   .pull-quote, .about-image { position: static; }
   .about-image { max-width: 480px; }
@@ -487,7 +495,7 @@ a.area-card:hover .area-card__arrow { color: var(--accent-ink); }
   .footer__grid { grid-template-columns: 1fr; gap: 2.25rem; }
   .hero__actions { flex-direction: column; align-items: stretch; }
   .hero__actions .link-arrow { align-self: flex-start; }
-  .hero__facts { grid-template-columns: 1fr; }
+  .hero__facts { grid-template-columns: 1fr 1fr; gap: .9rem 1.5rem; }
   .cta-banner__actions .btn { flex: 1 1 100%; }
   .towns { gap: .5rem 1.5rem; }
   .sidebar-card { padding: 1.5rem; }
