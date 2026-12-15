@@ -394,9 +394,9 @@ a.area-card:hover .area-card__arrow { color: var(--accent-ink); }
 .contact-fab__btn:hover { background: var(--ink-2); transform: translateY(-2px); }
 .contact-fab__btn:hover svg { stroke: var(--gold); }
 .contact-fab.open .contact-fab__btn { transform: rotate(45deg); }
-.contact-fab__menu { display: flex; flex-direction: column; align-items: flex-end; gap: .5rem; opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .25s var(--ease-out), transform .25s var(--ease-out); }
-.contact-fab.open .contact-fab__menu { opacity: 1; transform: translateY(0); pointer-events: all; }
-.contact-fab__item { display: flex; align-items: center; gap: .6rem; background: #fff; border: 1px solid var(--line); padding: .7rem 1.1rem .7rem .85rem; font-size: .85rem; font-weight: 600; color: var(--ink); box-shadow: var(--shadow); white-space: nowrap; transition: border-color .2s, transform .2s var(--ease-out); pointer-events: all; }
+.contact-fab__menu { display: flex; flex-direction: column; align-items: flex-end; gap: .5rem; opacity: 0; visibility: hidden; transform: translateY(8px); pointer-events: none; transition: opacity .25s var(--ease-out), transform .25s var(--ease-out), visibility 0s linear .25s; }
+.contact-fab.open .contact-fab__menu { opacity: 1; visibility: visible; transform: translateY(0); pointer-events: all; transition: opacity .25s var(--ease-out), transform .25s var(--ease-out), visibility 0s; }
+.contact-fab__item { display: flex; align-items: center; gap: .6rem; background: #fff; border: 1px solid var(--line); padding: .7rem 1.1rem .7rem .85rem; font-size: .85rem; font-weight: 600; color: var(--ink); box-shadow: var(--shadow); white-space: nowrap; transition: border-color .2s, transform .2s var(--ease-out); }
 .contact-fab__item:hover { border-color: var(--ink); transform: translateX(-2px); }
 
 /* --- Volver arriba --- */
