@@ -176,9 +176,12 @@ html { scrollbar-color: #A7B0BE var(--stone); scrollbar-width: thin; }
 .hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin-bottom: clamp(3rem, 8vh, 5.5rem); }
 .hero__actions .link-arrow { color: #fff; transition: color .3s var(--ease-out); }
 .hero__actions .link-arrow:hover { color: var(--gold); }
-.hero__facts { display: grid; grid-template-columns: repeat(2, max-content); gap: .7rem 3rem; border-top: 2px solid var(--gold); padding-top: 1.5rem; }
-.hero__facts li { font-size: .85rem; color: var(--on-ink-mid); line-height: 1.4; }
-.hero__facts strong { color: #fff; font-weight: 600; }
+.hero__facts { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; border-top: 1px solid var(--on-ink-line); padding-top: 1.6rem; }
+.hero__facts li { display: flex; flex-direction: column; gap: .5rem; padding: 0 clamp(.9rem, 1.6vw, 1.5rem); border-left: 1px solid var(--on-ink-line); }
+.hero__facts li:first-child { padding-left: 0; border-left: 0; }
+.hero__facts li:last-child { padding-right: 0; }
+.hero__fact { font-family: var(--ff-display); font-size: clamp(1.35rem, 1.9vw, 1.75rem); line-height: 1; color: #fff; letter-spacing: -.01em; white-space: nowrap; }
+.hero__fact-label { font-size: .66rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); line-height: 1.45; }
 
 /* Retrato */
 .portrait { position: relative; margin: 0; background: var(--ink-2); overflow: hidden; isolation: isolate; }
@@ -493,7 +496,9 @@ a.area-card:hover .area-card__arrow { color: var(--accent-ink); }
   .footer__grid { grid-template-columns: 1fr; gap: 2.25rem; }
   .hero__actions { flex-direction: column; align-items: stretch; }
   .hero__actions .link-arrow { align-self: flex-start; }
-  .hero__facts { grid-template-columns: 1fr 1fr; gap: .9rem 1.5rem; }
+  .hero__facts { grid-template-columns: 1fr 1fr; justify-content: stretch; row-gap: 1.6rem; }
+  .hero__facts li:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .hero__facts li:nth-child(even) { padding-right: 0; }
   .cta-banner__actions .btn { flex: 1 1 100%; }
   .towns { gap: .5rem 1.5rem; }
   .sidebar-card { padding: 1.5rem; }
