@@ -513,3 +513,8 @@ a.area-card:hover .area-card__arrow { color: var(--accent-ink); }
   .area-card[style*="primary-soft"]:hover .area-card__title { color: #fff; }
   .area-card[style*="primary-soft"]:hover .area-card__text { color: var(--on-ink-mid) !important; }
 }
+
+/* Marca: balanza de MAFE Abogados, discreta junto al nombre (la protagonista es la abogada) */
+.navbar__logo-mark { width: 34px; height: 31px; flex: none; color: var(--gold-deep); margin-right: .85rem; }
+.footer__logo-mark { display: block; width: 40px; height: 36px; color: var(--gold); margin-bottom: 1rem; }
+@media (max-width: 640px) { .navbar__logo-mark { width: 28px; height: 26px; margin-right: .65rem; } }
