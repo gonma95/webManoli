@@ -27,44 +27,15 @@
   <style>
     .layout-blog { display: grid; grid-template-columns: 1fr 320px; gap: 3rem; align-items: start; }
 
-    .blog-empty {
-      border: 1px solid var(--clr-card-border);
-      border-radius: var(--radius-lg);
-      padding: 4rem 3rem;
-      text-align: center;
-      background: transparent;
-    }
-    .blog-empty__icon {
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
-      background: var(--stone);
-      border: 1px solid var(--clr-card-border);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 1.75rem;
-    }
-    .blog-empty__icon [data-lucide] { width: 28px; height: 28px; stroke: var(--clr-gold-light); stroke-width: 1.4; fill: none; }
-    .blog-empty__label { display: inline-block; font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .18em; color: var(--clr-gold-light); margin-bottom: 1rem; }
-    .blog-empty h2 { font-family: var(--ff-serif); font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 600; color: var(--ink); line-height: 1.2; margin-bottom: 1rem; }
-    .blog-empty p { font-size: .95rem; color: var(--clr-mid); line-height: 1.85; max-width: 520px; margin: 0 auto 2rem; }
-
-    .blog-empty__topics { display: flex; flex-wrap: wrap; gap: .55rem; justify-content: center; max-width: 540px; margin: 0 auto 2.25rem; }
-    .topic-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: .4rem;
-      font-size: .78rem;
-      color: var(--clr-mid);
-      background: var(--stone);
-      border: 1px solid var(--clr-card-border);
-      padding: .35rem .85rem;
-      border-radius: 50px;
-    }
-    .topic-chip [data-lucide] { width: 13px; height: 13px; stroke: var(--clr-gold-light); stroke-width: 1.6; fill: none; }
-
-    .blog-empty__actions { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+    .post-list { border-top: 1px solid var(--ink); }
+    .post-row { position: relative; padding: 2rem 0 2.25rem; border-bottom: 1px solid var(--line); }
+    .post-row__meta { font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-deep); margin-bottom: .85rem; }
+    .post-row__title { font-family: var(--ff-display); font-weight: 400; font-size: clamp(1.6rem, 2.8vw, 2.2rem); line-height: 1.15; color: var(--ink); margin-bottom: .9rem; }
+    .post-row__title a { color: inherit; transition: color .2s; }
+    .post-row__title a::after { content: ''; position: absolute; inset: 0; }
+    .post-row:hover .post-row__title a { color: var(--accent); }
+    .post-row__excerpt { font-size: 1rem; color: var(--mid); line-height: 1.8; max-width: 62ch; margin-bottom: 1.1rem; }
+    .post-row__more { font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); border-bottom: 1px solid currentColor; padding-bottom: 2px; }
 
     .sidebar-card { background: transparent; border: 1px solid var(--clr-card-border); border-radius: var(--radius-lg); padding: 1.75rem; }
     .sidebar-card h4 { font-family: var(--ff-serif); font-size: 1.05rem; font-weight: 600; color: var(--ink); margin-bottom: 1rem; padding-bottom: .75rem; border-bottom: 1px solid var(--clr-card-border); }
@@ -82,9 +53,6 @@
     @media (max-width: 1024px) {
       .layout-blog { grid-template-columns: 1fr; }
       .blog-sidebar { position: static; }
-    }
-    @media (max-width: 640px) {
-      .blog-empty { padding: 3rem 1.5rem; }
     }
   </style>
 </head>
@@ -157,35 +125,21 @@
     <div class="container">
       <div class="layout-blog">
 
-        <!-- Empty state -->
-        <div>
-          <div class="blog-empty reveal">
-            <div class="blog-empty__icon">
-              <i data-lucide="feather"></i>
-            </div>
-            <h2>Estoy redactando los primeros artículos</h2>
-            <p>De momento el blog está vacío. Pronto encontrarás aquí guías prácticas, análisis de novedades y respuestas a las preguntas que más recibo en consulta.</p>
-
-            <div class="blog-empty__topics">
-              <span class="topic-chip"><i data-lucide="gavel"></i>Derecho Penal</span>
-              <span class="topic-chip"><i data-lucide="file-text"></i>Derecho Civil</span>
-              <span class="topic-chip"><i data-lucide="heart-handshake"></i>Familia y custodia</span>
-              <span class="topic-chip"><i data-lucide="landmark"></i>Recursos administrativos</span>
-              <span class="topic-chip"><i data-lucide="shield-check"></i>Violencia de género</span>
-            </div>
-
-            <div class="blog-empty__actions">
-              <a href="/contacto/" class="btn btn-primary">¿Tienes una duda? Escríbeme</a>
-              <a href="/servicios/" class="btn btn-outline">Ver áreas de práctica</a>
-            </div>
-          </div>
+        <!-- Artículos -->
+        <div class="post-list">
+          <article class="post-row reveal">
+            <p class="post-row__meta">Derecho Penal · <time datetime="2026-12-17">17 de diciembre de 2026</time> · 4 min</p>
+            <h2 class="post-row__title"><a href="/blog/abogado-penalista-desde-el-inicio/">En Derecho Penal, el primer paso puede marcar la diferencia</a></h2>
+            <p class="post-row__excerpt">Tanto si vas a interponer una denuncia como si te han citado como investigado, el momento en que pides asesoramiento puede ser determinante. Por qué no conviene esperar.</p>
+            <a href="/blog/abogado-penalista-desde-el-inicio/" class="post-row__more" aria-hidden="true" tabindex="-1">Leer artículo</a>
+          </article>
         </div>
 
         <!-- Sidebar -->
         <aside class="blog-sidebar">
           <div class="sidebar-card reveal">
             <h4>¿Necesitas orientación?</h4>
-            <p>Mientras llegan los primeros artículos, puedes pedir una primera consulta de una hora por 70 € para valorar tu caso de forma personalizada.</p>
+            <p>Cada caso es distinto. Puedes pedir una primera consulta de una hora por 70 € para valorar tu situación de forma personalizada.</p>
             <a href="/contacto/" class="btn btn-primary">Pedir cita</a>
           </div>
 

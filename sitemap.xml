@@ -73,8 +73,15 @@
 
   <url>
     <loc>https://manuelafernandez-abogada.com/blog/</loc>
-    <lastmod>2026-05-24</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://manuelafernandez-abogada.com/blog/abogado-penalista-desde-el-inicio/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 

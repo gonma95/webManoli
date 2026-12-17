@@ -24,7 +24,7 @@ Sitio estático (HTML + un único `css/styles.css` + `js/main.js`) desplegado en
 
 ## Capabilities and Constraints
 
-- Páginas: inicio, sobre mí, servicios, 5 áreas de práctica, abogada en Majadahonda, blog (vacío por ahora), contacto, aviso legal y política de privacidad.
+- Páginas: inicio, sobre mí, servicios, 5 áreas de práctica, abogada en Majadahonda, blog, contacto, aviso legal y política de privacidad.
 - Primera consulta: 70 €, ~1 hora, presencial u online.
 - Canales de contacto: solo teléfono y correo electrónico (más el formulario web). Nada de WhatsApp.
 - Horario: lunes a jueves 10:00–14:00 y 16:00–20:00; viernes 10:00–16:00.
